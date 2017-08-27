@@ -1,3 +1,5 @@
+
+
 ## How to configure Facebook Integration
 
 - Log into your Facebook account.
@@ -60,4 +62,4 @@ Secret App ID where it should be and click save.
 You will find your AppID and AppSecret at the Developer Dashboard. 
 
 There should be no issue if you have done it correctly.
-Hope it worked out for you!
+Go your website and test out.. Hope it worked out for you! 
