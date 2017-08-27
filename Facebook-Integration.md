@@ -8,7 +8,7 @@
 
 Click on "Add a New App" 
 ---
-![](http://i.imgur.com/G9oQcQA.png)
+![](http://i.imgur.com/ZMyeqXv.png)
 
 Choose your Appname & Email click so "Create App ID"
 
@@ -18,7 +18,7 @@ On next page you see "Facebook Login" click on that, if there is none. Then clic
 - Hover over "Facebook Login" and click Set Up. 
  Then choose WEB and continue. 
 
- Enter your site url and click Save.
+- Enter your site url and click Save.
 
 ## App Settings
 
@@ -34,21 +34,23 @@ and click Save Changes.
 
 ## Settings
 
-![](http://i.imgur.com/neROmlN.png)
+![](http://i.imgur.com/StYw9go.png)
 
 You still there? Good. 
 
 Now go up to "Settings" up in your left side corner. 
 
-In App Domains field, type in your domain 
-and then click Save Changes.
+In App Domains field type in your domain & also go to Category and select what fits you.
+
+ 
+Click Save Changes when done!
 
 ## App Review
 
 ![](http://i.imgur.com/BdYwdjn.png)
 
 You will see App Review in your left sidebar, click on it.
-Go and press and make your App Live! 
+Go and make your App Live! 
 
 
 ## Last bit. 
